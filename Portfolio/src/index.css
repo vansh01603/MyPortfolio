@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #f5f5f5;
+  background: #050505;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #050505;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Role animation */
+
+@keyframes roleChange {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  20% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  80% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+
+.role-animation {
+  animation: roleChange 2.5s ease-in-out;
+}
+
+/* Carousel */
+
+@keyframes carouselNext {
+  from {
+    opacity: 0;
+    transform: translateX(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes carouselPrevious {
+  from {
+    opacity: 0;
+    transform: translateX(-35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.carousel-next {
+  animation: carouselNext 550ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.carousel-previous {
+  animation: carouselPrevious 550ms cubic-bezier(0.22, 1, 0.36, 1);
+}
