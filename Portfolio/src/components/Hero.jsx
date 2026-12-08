@@ -238,7 +238,7 @@ function Hero() {
               </a>
 
               <a
-                href="/Vansh_Narang_Resume(1).pdf"
+                href="/Vansh_Narang_Resume.pdf"
                 target="_blank"
                 className="rounded-full border border-white/15 px-6 py-3 font-medium transition hover:border-white/30 hover:bg-white/5"
               >
