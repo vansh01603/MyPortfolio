@@ -27,7 +27,7 @@ function Contact() {
         </h2>
 
         <a
-          href="mailto:narangvansh0006@gmail.com"
+          href="mailto:narangvansh006@gmail.com"
           className="mt-10 inline-flex items-center gap-2 rounded-full bg-white px-7 py-3 font-medium text-black transition hover:bg-white/90"
         >
           <FaEnvelope />
@@ -64,7 +64,7 @@ function Contact() {
           </a>
 
           <a
-            href="mailto:narangvansh0006@gmail.com"
+            href="mailto:narangvansh006@gmail.com"
             className="text-white/30 transition hover:text-[#EA4335]"
           >
             <FaEnvelope size={22} />
